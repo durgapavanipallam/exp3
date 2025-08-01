@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Our Online Store</h1>
+    <div id="cart-count">
+      <span>Cart: </span><span id="cart-items">0</span> item(s)
+    </div>
+  </header>
+
+  <div class="products">
+    <div class="product">
+      <img src="https://image01-in.oneplus.net/media/202504/29/f7dd3061e62632c0f49d1f9c28ccc214.png?x-amz-process=image/format,webp/quality,Q_80" alt="Product 1">
+      <h3>Product 1</h3>
+      <p>$25.00</p>
+      <button class="add-to-cart" data-product="Product 1" data-price="25">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://suprememobiles.in/cdn/shop/files/RedmiNote145G-MystiqueWhite.png?v=1733893192" alt="Product 2">
+      <h3>Product 2</h3>
+      <p>$30.00</p>
+      <button class="add-to-cart" data-product="Product 2" data-price="30">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://www.telegraph.co.uk/content/dam/recommended/2025/05/20/TELEMMGLPICT000425244583_17477562398800_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwfSVWeZ_vEN7c6bHu2jJnT8.jpeg?imwidth=640" alt="Product 3">
+      <h3>Product 3</h3>
+      <p>$50.00</p>
+      <button class="add-to-cart" data-product="Product 3" data-price="50">Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items-list">
+      <!-- Cart items will be added here -->
+    </ul>
+    <p id="cart-total">Total: $0.00</p>
+    <button id="checkout" disabled>Checkout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
